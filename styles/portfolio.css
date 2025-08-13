@@ -1,0 +1,262 @@
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/* shared style */
+.secondary-bg {
+  background-color: #fff8f3;
+}
+.text-primary {
+  color: #fd6e0a;
+}
+.dark-2 {
+  color: #474747;
+}
+
+.btn-primary {
+  background-color: #fd6e0a;
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+  border: none;
+  padding: 18px 35px;
+  border-radius: 5px;
+}
+
+.section-title {
+  font-size: 35px;
+  font-weight: bold;
+  color: #181818;
+}
+
+.section-description {
+  font-size: 18px;
+  color: #757575;
+}
+
+.text-center {
+  text-align: center;
+}
+/* header  */
+.header {
+  background-image: url("../images/header_bg.png");
+  background-repeat: no-repeat;
+  background-position: bottom right;
+}
+
+/* Nav styles */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 200px;
+}
+
+.nav-title {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin-right: 50px;
+}
+
+nav li a {
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* banner styles */
+.banner {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 35px 0 200px;
+}
+.banner-content {
+  max-width: 580px;
+}
+.banner-greetings {
+  font-size: 45px;
+  font-weight: 600;
+}
+
+.banner-title {
+  font-weight: bold;
+  font-size: 85px;
+}
+.banner-profile-pic {
+  width: 550px;
+}
+#graduate {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* main styles */
+main {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+main section {
+  margin-top: 130px;
+  margin-bottom: 130px;
+}
+
+/* about styles */
+.about {
+  border-radius: 10px;
+  padding: 130px 150px;
+  text-align: center;
+}
+.about-items {
+  display: flex;
+  justify-content: space-around;
+  gap: 35px;
+}
+.item-description {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* skills section styles */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.skills-container > :nth-last-child(2) {
+  grid-column: 2 / span 1; /* শুরু হয় মাঝখান থেকে */
+}
+
+.skills-container > :last-child {
+  grid-column: 3 / span 1; /* ঠিক পাশে আসে */
+}
+
+.skill {
+  padding: 17px;
+  border-radius: 5px;
+  height: 120px;
+  box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+/* resume section styles */
+.resume-container {
+  display: flex;
+  flex-direction: column;
+
+  gap: 34px;
+}
+.experience-sub-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.experience-description,
+.experience-sub-title {
+  color: #757575;
+}
+.resume hr {
+  margin: 30px 5px;
+}
+
+.resume-download-cv {
+  margin-top: 50px;
+}
+.resume-column-title {
+  font-size: 25px;
+}
+
+/* footer styles */
+footer {
+  padding: 130px 230px;
+  display: flex;
+  gap: 100px;
+}
+.footer-column {
+  width: 50%;
+}
+
+footer input[type="text"],
+footer input[type="email"],
+footer textarea {
+  height: 64px;
+  border-radius: 5px;
+  background-color: white;
+  display: block;
+  width: 100%;
+  padding: 10px 20px;
+  margin-bottom: 24px;
+  border: none;
+}
+
+/* responsive media query */
+@media screen and (max-width: 576px) {
+  .resume-container,
+  .banner,
+  footer,
+  nav,
+  nav > ul,
+  .about-items {
+    flex-direction: column;
+  }
+
+  nav > ul {
+    gap: 20px;
+  }
+
+  .btn-primary {
+    margin-bottom: 20px;
+  }
+
+  .banner {
+    margin: 20px;
+  }
+
+  .banner-profile-pic {
+    width: 100%;
+  }
+
+  .header {
+    background-image: none;
+  }
+
+  footer,
+  .about {
+    padding: 20px;
+  }
+
+  .footer-column {
+    width: 100%;
+  }
+
+  footer input[type="text"],
+  footer input[type="email"],
+  footer textarea {
+    width: calc(100% - 40px);
+  }
+  .skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+}
+
+/* tablet specific media query */
+@media screen and (min-width: 576px) and (max-width: 990px) {
+  .banner {
+    flex-direction: column;
+  }
+}
